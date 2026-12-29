@@ -6,7 +6,7 @@
 
 ## 下载安装
 
-前往 [Releases](https://github.com/Acodemiao/swoop-app/releases/latest) 页面下载对应 Mac 芯片的安装包：
+前往 [Releases](https://github.com/amiao97/swoop-app/releases/latest) 页面下载对应 Mac 芯片的安装包：
 
 | 芯片架构 | 安装包文件名 | 适用机型 |
 | :--- | :--- | :--- |
@@ -49,4 +49,4 @@ xattr -dr com.apple.quarantine /Applications/Swoop.app
 
 ## 问题反馈
 
-使用中遇到问题或有功能建议，欢迎直接在 [Issues](https://github.com/Acodemiao/swoop-app/issues) 提交反馈。
+使用中遇到问题或有功能建议，欢迎直接在 [Issues](https://github.com/amiao97/swoop-app/issues) 提交反馈。
